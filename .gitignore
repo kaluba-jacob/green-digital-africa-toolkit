@@ -47,3 +47,14 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# Raw confidential data - NEVER push to GitHub
+data-raw/
+data/
+
+# All spreadsheet and data file types
+*.xlsx
+*.xls
+*.csv
+*.dta
+*.rds
